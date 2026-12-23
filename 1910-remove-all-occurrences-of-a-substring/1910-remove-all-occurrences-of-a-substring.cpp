@@ -1,17 +1,18 @@
 class Solution {
 public:
     string removeOccurrences(string s, string part) {
-        string ans = "";
+       string ans = "";
+       int  m = part.length();
 
-        for (char ch : s) {
-            ans.push_back(ch);
+       for(int i = 0; i<s.length(); i++){
+        ans += s[i];
 
-            if (ans.size() >= part.size() &&
-                ans.substr(ans.size() - part.size()) == part) {
-                ans.erase(ans.size() - part.size());
-            }
+        if(ans.length() >= m && ans.substr(ans.length()-m) == part){
+            ans.erase(ans.length() - m, m);
         }
+       }
 
-        return ans;
+       return ans;
+
     }
 };
