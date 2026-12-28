@@ -8,37 +8,35 @@ public:
         vector<int> ans;
 
         while(srow <= erow && scol <= ecol){
-        
-        //top
-        for(int j=scol; j<=ecol; j++){
-            ans.push_back(matrix[srow][j]);
-        }
-
-        //right
-        for(int i=srow+1; i<=erow; i++){
-            ans.push_back(matrix[i][ecol]);
-        }
-
-        //bottom
-        for(int j=ecol-1; j>=scol; j--){
-            if(srow == erow){
-                break;
+            //top: left to right
+            for(int j=scol; j<=ecol; j++){
+                ans.push_back(matrix[srow][j]);
             }
-            ans.push_back(matrix[erow][j]);
-        }
 
-        //left
-        for(int i=erow-1; i>srow; i--){
-            if(scol == ecol){
-                break;
+            //right: top to bottom
+            for(int i=srow+1; i<=erow; i++){
+                ans.push_back(matrix[i][ecol]);
             }
-            ans.push_back(matrix[i][scol]);
-        }
-        srow++;
-        scol++;
-        erow--;
-        ecol--;
 
+            //bottom: right to left
+            for(int j=ecol-1; j>=scol; j--){
+                if(srow == erow){
+                    break;
+                }
+                ans.push_back(matrix[erow][j]);
+            }
+
+            //left: bottom to top
+            for(int i=erow-1; i>srow; i--){
+                if(scol == ecol){
+                    break;
+                }
+                ans.push_back(matrix[i][scol]);
+            }
+            srow++;
+            scol++;
+            erow--;
+            ecol--;
         }
         return ans;
     }
