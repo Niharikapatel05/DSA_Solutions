@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Niharikapatel05/DSA_Solutions/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/Niharikapatel05/DSA_Solutions/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Niharikapatel05/DSA_Solutions/tree/master/0151-reverse-words-in-a-string) |
+| [0234-palindrome-linked-list](https://github.com/Niharikapatel05/DSA_Solutions/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/Niharikapatel05/DSA_Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0443-string-compression](https://github.com/Niharikapatel05/DSA_Solutions/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/Niharikapatel05/DSA_Solutions/tree/master/0567-permutation-in-string) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Niharikapatel05/DSA_Solutions/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Niharikapatel05/DSA_Solutions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0234-palindrome-linked-list](https://github.com/Niharikapatel05/DSA_Solutions/tree/master/0234-palindrome-linked-list) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Niharikapatel05/DSA_Solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Monotonic Stack
 |  |
@@ -138,4 +140,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Niharikapatel05/DSA_Solutions/tree/master/0084-largest-rectangle-in-histogram) |
+## Linked List
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/Niharikapatel05/DSA_Solutions/tree/master/0234-palindrome-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/Niharikapatel05/DSA_Solutions/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
