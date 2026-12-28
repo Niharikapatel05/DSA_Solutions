@@ -1,35 +1,21 @@
 class Solution {
 public:
-   bool checkInclusion(string s1, string s2) {
-       int n1=s1.length();
-       int n2=s2.length();
-       if(n1>n2) return false;
+    string sortString(string str){
+        sort (str.begin(), str.end());
+        return str;
+    } 
+    bool checkInclusion(string s1, string s2) {
+        s1 = sortString(s1);
+        if(s1.length() > s2.length()){
+            return false;
+        }
+        for(int idx = 0; idx <= s2.length()-s1.length(); idx++){
+            string substr = s2.substr(idx, s1.length());
 
-
-       vector<int>count1(26,0);
-       vector<int>count2(26,0);
-
-
-       for(int i=0;i<n1;i++)
-       {
-           count1[s1[i]-'a']++;
-           count2[s2[i]-'a']++;
-       }
-
-
-
-
-       if(count1==count2) return true;
-       
-       int j=0;
-       for(int i=n1;i<n2;i++)
-       {
-           count2[s2[i]-'a']++;
-           count2[s2[j]-'a']--;
-           if(count1==count2) return true;
-           j++;
-       }
-       return false;
-   }
+            if(s1 == sortString(substr)){
+                return true;
+            }
+        }
+        return false;
+    }
 };
-
