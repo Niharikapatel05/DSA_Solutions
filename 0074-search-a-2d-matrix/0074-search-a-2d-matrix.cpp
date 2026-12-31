@@ -1,13 +1,13 @@
 class Solution {
 public:
     bool searchMatrix(vector<vector<int>>& matrix, int target) {
-        int m = matrix.size();
-        int n = matrix[0].size();
+        int m = matrix.size(); //row
+        int n = matrix[0].size(); //col
         int low = 0;
         int high = m*n-1;
 
         while(low <= high){
-            int mid = low+(high - low) / 2;
+            int mid = low + (high-low)/2;
             int row = mid/n;
             int col = mid%n;
 
