@@ -1,13 +1,13 @@
 class Solution {
 public:
     bool searchMatrix(vector<vector<int>>& matrix, int target) {
-        int m = matrix.size();
+        int m = matrix.size();//row
         int n = matrix[0].size();
 
         int row = 0;
         int col = n-1;
 
-        while(row < m && col >=0){
+        while(row<m && col>=0){
             if(matrix[row][col] == target){
                 return true;
             }
@@ -17,7 +17,7 @@ public:
             else{
                 row++;
             }
-        }    
-        return false;
+        }
+        return false;    
     }
 };
